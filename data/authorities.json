@@ -1,0 +1,44 @@
+[
+  {
+    "city": "Dubai",
+    "contact": "+971500000000",
+    "service": "Dubai Police Emergency",
+    "description": "Dubai Police emergency services for traffic accidents and emergencies"
+  },
+  {
+    "city": "Abu Dhabi",
+    "contact": "+971511111111", 
+    "service": "Abu Dhabi Police Emergency",
+    "description": "Abu Dhabi Police emergency services for traffic accidents and emergencies"
+  },
+  {
+    "city": "Sharjah",
+    "contact": "+971522222222",
+    "service": "Sharjah Police Emergency", 
+    "description": "Sharjah Police emergency services for traffic accidents and emergencies"
+  },
+  {
+    "city": "Ajman",
+    "contact": "+971533333333",
+    "service": "Ajman Police Emergency",
+    "description": "Ajman Police emergency services for traffic accidents and emergencies"
+  },
+  {
+    "city": "Umm Al Quwain",
+    "contact": "+971544444444",
+    "service": "Umm Al Quwain Police Emergency",
+    "description": "Umm Al Quwain Police emergency services for traffic accidents and emergencies"
+  },
+  {
+    "city": "Ras Al Khaimah",
+    "contact": "+971555555555",
+    "service": "Ras Al Khaimah Police Emergency",
+    "description": "Ras Al Khaimah Police emergency services for traffic accidents and emergencies"
+  },
+  {
+    "city": "Fujairah",
+    "contact": "+971566666666",
+    "service": "Fujairah Police Emergency",
+    "description": "Fujairah Police emergency services for traffic accidents and emergencies"
+  }
+]

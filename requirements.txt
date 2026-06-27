@@ -1,0 +1,47 @@
+# CrashSentinel Requirements
+# AI-Powered Crash Detection & Emergency Alert System
+
+# FastAPI and ASGI server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# Database and ORM
+sqlalchemy==2.0.23
+pydantic-settings==2.1.0
+
+# Google AI / Gemini
+google-generativeai==0.3.2
+google-ai-generativelanguage==0.6.2
+
+# HTTP Client for async requests
+aiohttp==3.9.1
+httpx==0.25.2
+
+# Image and Video Processing
+opencv-python==4.8.1.78
+Pillow>=10.0.0,<11.0.0  # Updated to support Python 3.14
+numpy==1.25.2
+
+# Data validation and serialization
+pydantic==2.5.2
+
+# Text-to-Speech
+pyttsx3==2.90
+
+# Environment and configuration
+python-dotenv==1.0.0
+
+# Logging and monitoring
+structlog==23.2.0
+
+# Development and testing (optional)
+pytest==7.4.3
+pytest-asyncio==0.21.1
+black==23.11.0
+flake8==6.1.0
+mypy==1.7.1
+
+# Additional utilities
+python-multipart==0.0.6
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
